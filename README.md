@@ -7,7 +7,6 @@
 </div>
 <br />
 <p align="center">
-  <a href="https://github.com/ionic-team/ionic-portals-android/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ionic-team/ionic-portals-android/ci.yml?branch=main&style=flat-square" /></a>
   <a href="https://www.npmjs.com/package/@ionic/portals"><img src="https://img.shields.io/npm/dw/@ionic/portals?style=flat-square" /></a>
   <a href="https://www.npmjs.com/package/@ionic/portals"><img src="https://img.shields.io/npm/l/@ionic/portals?style=flat-square" /></a>
 </p>
@@ -28,6 +27,10 @@ Ionic Portals is a supercharged native Web View component for iOS and Android th
 ## Getting Started
 
 See our docs to [get started with Portals](https://ionic.io/docs/portals/getting-started/guide).
+
+## Local verification
+
+With JDK 17, Android SDK Platform 36, and npm installed, run `npm run verify` from the repository root. CI runs the same library build and unit-test tasks; it does not run on-device UI tests.
 
 ## License
 
